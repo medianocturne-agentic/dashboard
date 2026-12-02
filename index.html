@@ -1,120 +1,147 @@
-<!doctype html>
-<html lang="en" data-generated="8b9f3e29b2b9"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en" data-generated="1004544767de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Holdings</title>
 <style>
-:root{color-scheme:dark}
+:root{--bg:#0b0f14;--panel:#121821;--line:#232c38;--text:#e6edf3;--muted:#8b98a5;--up:#3fb950;--down:#f85149;--warn:#d29922;--accent:#58a6ff}
 *{box-sizing:border-box}
-body{margin:0;background:#0b0f14;color:#c9d1d9;font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-variant-numeric:tabular-nums}
-.wrap{max-width:1000px;margin:0 auto;padding:16px}
-h1{margin:0;font-size:24px;color:#e6edf3}
-h2{font-size:16px;margin:26px 0 8px;color:#e6edf3;border-bottom:1px solid #21262d;padding-bottom:4px}
-.stamp{display:inline-block;margin-top:6px;padding:6px 10px;border:1px solid #d29922;border-radius:6px;color:#f0c674;font-weight:600}
-.muted{color:#8b949e;font-size:13px}
-.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-.cell,.card{background:#11161d;border:1px solid #21262d;border-radius:8px;padding:12px;min-width:0}
-.k{color:#8b949e;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
-.v{font-size:20px;font-weight:600;color:#e6edf3}
-.pos{color:#3fb950} .neg{color:#f85149}
-.kv{display:grid;grid-template-columns:repeat(3,1fr);gap:8px 14px;margin-top:8px}
-.kv div{min-width:0;overflow-wrap:anywhere}
-.warn{color:#f0c674}
-.chart{width:100%;height:auto;display:block}
-.chart .grid{stroke:#30363d;stroke-dasharray:3 3}
-.chart .zero{stroke:#8b949e;stroke-width:1.5}
-.chart .ax{fill:#8b949e;font-size:10px;text-anchor:middle}
-.chart .lbl{fill:#e6edf3;font-size:12px;font-weight:600}
-.chart .sub{fill:#8b949e;font-size:10px}
-.dust{font-size:13px;color:#8b949e;padding:8px 12px;border:1px dashed #30363d;border-radius:6px;overflow-wrap:anywhere}
-footer{margin-top:28px;padding-top:10px;border-top:1px solid #21262d}
-@media (max-width:760px){.grid4{grid-template-columns:1fr 1fr}.kv{grid-template-columns:1fr 1fr}}
-@media (max-width:420px){.grid4,.kv{grid-template-columns:1fr}}
-</style></head>
-<body><div class="wrap">
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text)}
+body{font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-variant-numeric:tabular-nums;padding:16px;max-width:1100px;margin:0 auto}
+h1{font-size:24px;margin:0 0 4px}
+h2{font-size:17px;margin:28px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.stamp{font-size:20px;font-weight:700;color:var(--warn)}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.up{color:var(--up)}
+.down{color:var(--down)}
+.warn{color:var(--warn)}
+.grid{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(4,1fr)}.cards{grid-template-columns:repeat(2,1fr)}}
+.cell,.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.cell .k{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.cell .v{font-size:22px;font-weight:700;margin:2px 0}
+.cards{display:grid;grid-template-columns:1fr;gap:12px}
+.card h3{margin:0 0 8px;font-size:17px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;font-size:14px}
+.kv dt{color:var(--muted)}
+.kv dd{margin:0;text-align:right}
+.recon{margin-top:10px;padding:10px 14px;border:1px dashed var(--line);border-radius:10px;font-size:14px;overflow-wrap:anywhere}
+.note{font-size:13px;color:var(--muted);margin-top:8px}
+.flag{display:inline-block;font-size:12px;padding:1px 7px;border-radius:9px;border:1px solid var(--warn);color:var(--warn)}
+svg{width:100%;height:auto;display:block}
+.dust{font-size:14px;padding:10px 14px;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow-wrap:anywhere}
+footer{margin-top:32px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+
 <header>
 <h1>Holdings</h1>
-<div class="stamp">Snapshot 2026-12-02 11:07 CT</div>
+<div class="stamp">Snapshot 2026-12-02 12:06 CT</div>
 <div class="muted">Account ••••6877 · static snapshot — values as of generation, not live</div>
 </header>
 
 <h2>Summary</h2>
-<div class="grid4">
-<div class="cell"><div class="k">Account value</div><div class="v">$158.64</div><div class="muted">equity $153.96 · options $0.00 · crypto $2.45 · cash $2.23</div></div>
-<div class="cell"><div class="k">Total unrealized</div><div class="v pos">+$6.40</div><div class="muted">+4.27% on cost $150.00 (3 positions)</div></div>
-<div class="cell"><div class="k">Day change, open equities</div><div class="v neg">−$10.68</div><div class="muted">−6.49% vs prior close $8.40 (NVDX)</div></div>
-<div class="cell"><div class="k">Cash</div><div class="v">$2.23</div><div class="muted">buying power $2.23</div></div>
+<div class="grid">
+ <div class="cell"><div class="k">Account value</div><div class="v">$160.56</div>
+  <div class="small muted">Equity $155.88 · Options $0.00 · Crypto $2.44 · Cash $2.23</div></div>
+ <div class="cell"><div class="k">Total unrealized</div><div class="v up">+$8.33</div>
+  <div class="small muted">+5.55% vs cost basis $150.00 (open positions only)</div></div>
+ <div class="cell"><div class="k">Day change · open equities</div><div class="v down">−$8.76</div>
+  <div class="small muted">NVDX −5.32% vs prior close $8.40</div></div>
+ <div class="cell"><div class="k">Cash</div><div class="v">$2.23</div>
+  <div class="small muted">Buying power $2.23</div></div>
 </div>
-<p class="muted">Reconciliation: equity $153.96 + options $0.00 + crypto $2.45 + cash $2.23 = <b>$158.64</b> = broker total_value $158.64 ✓. (Per-position values below use live quotes and may differ from the broker's figures by cents.)</p>
+<div class="recon"><b>Reconciliation:</b> equity $155.88468 + options $0.00 + crypto $2.44400 + cash $2.23000 = <b>$160.55868</b> = total_value $160.55868 ✓</div>
 
-<h2>Realized P/L <span class="muted">— closed positions only, excluding open P/L</span></h2>
-<div class="kv">
-<div><span class="k">Today</span><br>no closed positions today</div>
-<div><span class="k">Today's closes</span><br>none</div>
-<div><span class="k">Week to date</span><br>no closed positions this week (0 trades)</div>
+<h2>Realized P/L</h2>
+<div class="card">
+ <div class="small muted">Closed positions only, excluding open P/L.</div>
+ <dl class="kv" style="margin-top:8px">
+  <dt>Today's realized</dt><dd>no closed positions today (0 closing trades)</dd>
+  <dt>Week-to-date realized</dt><dd>no closed positions this week (0 trades)</dd>
+ </dl>
 </div>
 
-<h2>Entry vs current (% from cost)</h2>
-<svg viewBox="0 0 600 130" class="chart" role="img" aria-label="Entry vs current, percent from cost">
-<line x1="170.0" y1="15" x2="170.0" y2="105" class="grid"/><text x="170.0" y="122" class="ax">-50%</text>
-<line x1="238.3" y1="15" x2="238.3" y2="105" class="grid"/><text x="238.3" y="122" class="ax">-40%</text>
-<line x1="306.7" y1="15" x2="306.7" y2="105" class="grid"/><text x="306.7" y="122" class="ax">-30%</text>
-<line x1="375.0" y1="15" x2="375.0" y2="105" class="grid"/><text x="375.0" y="122" class="ax">-20%</text>
-<line x1="443.3" y1="15" x2="443.3" y2="105" class="grid"/><text x="443.3" y="122" class="ax">-10%</text>
-<line x1="580.0" y1="15" x2="580.0" y2="105" class="grid"/><text x="580.0" y="122" class="ax">+10%</text>
-<line x1="511.7" y1="10" x2="511.7" y2="108" class="zero"/><text x="511.7" y="122" class="ax">0%</text>
-<text x="4" y="37" class="lbl">NVDX +5.58%</text><text x="4" y="51" class="sub">$7.44 → $7.8551/sh</text>
-<line x1="511.7" y1="40" x2="549.8" y2="40" stroke="#3fb950" stroke-width="6"/>
-<circle cx="511.7" cy="40" r="5" fill="#0b0f14" stroke="#c9d1d9" stroke-width="2"/><circle cx="549.8" cy="40" r="5" fill="#3fb950"/>
-<text x="4" y="77" class="lbl">FET −41.50%</text><text x="4" y="91" class="sub">$0.2080 → $0.1217/coin</text>
-<line x1="511.7" y1="80" x2="228.1" y2="80" stroke="#f85149" stroke-width="6"/>
-<circle cx="511.7" cy="80" r="5" fill="#0b0f14" stroke="#c9d1d9" stroke-width="2"/><circle cx="228.1" cy="80" r="5" fill="#f85149"/>
+<h2>Entry vs current (% change from cost)</h2>
+<div class="card">
+<svg viewBox="0 0 360 150" role="img" aria-label="Entry versus current percent change chart">
+ <line x1="125.71" y1="20" x2="125.71" y2="120" stroke="#232c38" stroke-dasharray="3 3"/>
+ <line x1="197.14" y1="20" x2="197.14" y2="120" stroke="#232c38" stroke-dasharray="3 3"/>
+ <line x1="340" y1="20" x2="340" y2="120" stroke="#232c38" stroke-dasharray="3 3"/>
+ <line x1="268.57" y1="16" x2="268.57" y2="124" stroke="#8b98a5" stroke-width="1"/>
+ <text x="125.71" y="138" fill="#8b98a5" font-size="9" text-anchor="middle">−40%</text>
+ <text x="197.14" y="138" fill="#8b98a5" font-size="9" text-anchor="middle">−20%</text>
+ <text x="268.57" y="138" fill="#8b98a5" font-size="9" text-anchor="middle">0%</text>
+ <text x="340" y="138" fill="#8b98a5" font-size="9" text-anchor="middle">+20%</text>
+ <text x="4" y="45" fill="#e6edf3" font-size="11" font-weight="700">NVDX</text>
+ <text x="4" y="57" fill="#8b98a5" font-size="8">$7.44→$7.95/sh</text>
+ <rect x="268.57" y="40" width="24.64" height="10" fill="#3fb950" opacity=".55"/>
+ <circle cx="268.57" cy="45" r="4" fill="none" stroke="#e6edf3" stroke-width="1.5"/>
+ <circle cx="293.21" cy="45" r="4" fill="#3fb950"/>
+ <text x="300" y="48" fill="#3fb950" font-size="10">+6.90%</text>
+ <text x="4" y="95" fill="#e6edf3" font-size="11" font-weight="700">FET</text>
+ <text x="4" y="107" fill="#8b98a5" font-size="8">$0.2080→$0.1217/coin</text>
+ <rect x="120.32" y="90" width="148.25" height="10" fill="#f85149" opacity=".55"/>
+ <circle cx="268.57" cy="95" r="4" fill="none" stroke="#e6edf3" stroke-width="1.5"/>
+ <circle cx="120.32" cy="95" r="4" fill="#f85149"/>
+ <text x="128" y="86" fill="#f85149" font-size="10">−41.51%</text>
 </svg>
-<p class="muted">Hollow circle = entry (0%), filled = current. Green gain, red loss. No option rows (no open options; option rows would be tinted). STRK excluded as dust.</p>
+<div class="note">Sorted best to worst. Hollow circle = entry (0%), filled = current. Option rows would be tinted; none held. STRK (dust) is summarised below instead of charted.</div>
+</div>
 
 <h2>Equity positions</h2>
-<div class="card">
-<div class="v">NVDX <span class="muted">· 19.6 sh</span></div>
-<div class="kv">
-<div><span class="k">Entry</span><br>$7.44</div>
-<div><span class="k">Last</span><br>$7.8551 <span class="muted">bid $7.85 / ask $7.86</span></div>
-<div><span class="k">Day change</span><br><span class="neg">−6.49% · −$10.68</span> <span class="muted">vs $8.40</span></div>
-<div><span class="k">Market value</span><br>$153.96 <span class="muted">(97.1% of acct)</span></div>
-<div><span class="k">Cost basis</span><br>$145.82</div>
-<div><span class="k">Unrealized</span><br><span class="pos">+$8.14 · +5.58%</span></div>
-<div><span class="k">Spread</span><br>12.7 bp</div>
-<div><span class="k">Sellable / reserved</span><br>19.6 / 0</div>
-<div><span class="k">Resting stop</span><br><span class="warn">none</span> <span class="muted">(open order book checked)</span></div>
-</div>
-<p class="muted">Held before today (no intraday quantity).</p>
+<div class="cards">
+ <div class="card">
+  <h3>NVDX <span class="small muted">19.6 sh</span></h3>
+  <dl class="kv">
+   <dt>Entry (avg cost)</dt><dd>$7.4400</dd>
+   <dt>Last</dt><dd>$7.9533 <span class="muted small">bid $7.95 / ask $7.96</span></dd>
+   <dt>Day change</dt><dd class="down">−5.32% · −$8.76 <span class="muted small">vs $8.40 close 2026-12-01</span></dd>
+   <dt>Market value</dt><dd>$155.88 <span class="muted small">97.09% of account</span></dd>
+   <dt>Cost basis</dt><dd>$145.82</dd>
+   <dt>Unrealized</dt><dd class="up">+$10.06 · +6.90%</dd>
+   <dt>Spread</dt><dd>12.6 bp</dd>
+   <dt>Sellable / reserved</dt><dd>19.6 / 0</dd>
+   <dt>Resting stop</dt><dd class="warn">none — no open order on the book</dd>
+  </dl>
+  <div class="note">Held before today (0 shares bought intraday).</div>
+ </div>
 </div>
 
 <h2>Option positions</h2>
-<p>No open option positions. No resting option orders.</p>
+<div class="card muted">No open option positions. No resting option orders.</div>
 
 <h2>Crypto positions</h2>
-<div class="card">
-<div class="v">FET <span class="muted">· Artificial Superintelligence · 20 coins</span></div>
-<div class="kv">
-<div><span class="k">Avg cost</span><br>$0.2080/coin</div>
-<div><span class="k">Mark</span><br>$0.12168 <span class="muted">bid $0.12047 / ask $0.12289</span></div>
-<div><span class="k">Market value</span><br>$2.43 <span class="muted">(1.5% of acct)</span></div>
-<div><span class="k">Cost basis</span><br>$4.16</div>
-<div><span class="k">Unrealized</span><br><span class="neg">−$1.73 · −41.50%</span></div>
-<div><span class="k">Day change</span><br><span class="pos">+1.76% · +$0.04</span> <span class="muted">vs Central-midnight close $0.11957</span></div>
-<div><span class="k">Spread</span><br>198 bp · ≈$0.05 round trip on this size</div>
-<div><span class="k">Sellable / held</span><br>20 / 0</div>
-<div><span class="k">Resting order</span><br><span class="warn">none</span> <span class="muted">(crypto order book checked)</span></div>
+<div class="cards">
+ <div class="card">
+  <h3>FET <span class="small muted">Artificial Superintelligence · 20 coins</span></h3>
+  <dl class="kv">
+   <dt>Average cost</dt><dd>$0.2080 /coin <span class="muted small">($4.16 ÷ 20, direct basis)</span></dd>
+   <dt>Mark</dt><dd>$0.12167 <span class="muted small">bid $0.12046 / ask $0.12288</span></dd>
+   <dt>Market value</dt><dd>$2.43 <span class="muted small">1.52% of account</span></dd>
+   <dt>Cost basis</dt><dd>$4.16</dd>
+   <dt>Unrealized</dt><dd class="down">−$1.73 · −41.51%</dd>
+   <dt>Day change</dt><dd class="up">+1.75% · +$0.04 <span class="muted small">vs Central-midnight close $0.11957</span></dd>
+   <dt>Spread</dt><dd class="warn">199 bp · ≈$0.05 round trip on 20 coins</dd>
+   <dt>Sellable / held for sell</dt><dd>20 / 0</dd>
+   <dt>Resting order</dt><dd class="warn">none — crypto order book read, empty</dd>
+  </dl>
+  <div class="note">Not opened today. The ~$0.05 round-trip spread is small next to the −$1.73 loss but large relative to the position's $2.43 value.</div>
+ </div>
 </div>
-<p class="muted">Held before today (direct cost basis; no intraday buys). The ≈$0.05 round-trip spread cost is small next to the −$1.73 unrealized here.</p>
-</div>
-<p class="dust">Dust: STRK (Starknet Token) · 0.5 coin · $0.013 value · mark $0.02632 · entry $0.04/coin ($0.02 basis, −$0.007) · source not identified in broker data · no resting order.</p>
+<div class="dust" style="margin-top:12px"><b>Dust:</b> STRK (Starknet Token) · 0.5 coin · $0.0130 · price $0.02602 · entry $0.0400/coin (cost $0.02, unrealized −$0.007) · held before today; origin not stated in the broker data read. No resting order.</div>
+<div class="note">Crypto at quote marks sums to $2.4464; broker's crypto_value is $2.4440 — a $0.002 pricing-time difference, not a missing asset.</div>
 
 <h2>Today's orders</h2>
-<p>No equity, option or crypto orders today.</p>
+<div class="card muted">No equity, option or crypto orders today. No open orders of any kind.</div>
 
-<footer class="muted">
-Generated 2026-12-02 11:07 CT · values as of generation, not live.<br>
+<footer>
+Generated 2026-12-02 12:06 CT · values as of generation, not live.<br>
 Buying power equals cash — limited margin provides instant settlement, not borrowing.
 </footer>
-</div></body></html>
+</body>
+</html>
